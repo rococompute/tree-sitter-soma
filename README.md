@@ -70,14 +70,14 @@ loads it. Those are the versions in Emacs 29 and 30.
 npm install         # tree-sitter-cli, pinned in package.json
 make generate       # src/parser.c from grammar.js
 make test           # test/corpus (trees) and test/highlight (captures)
-make corpus         # parse every Soma file in ../soma and ../pantheon
+make corpus         # parse every Soma file in ../soma and ../market
 ```
 
 `grammar.js` is the grammar. `src/scanner.c` reads what a regular
 expression can't: nested comments, sentence ends, and `#lang`. After
 changing the grammar, run `make generate` and commit `src/` with it.
 `make corpus` should keep reporting no files with an error. When it was
-written, all 228 Soma files in soma and pantheon parsed cleanly, and so
+written, all 228 Soma files in soma and market parsed cleanly, and so
 did stdpp's 86 Rocq files.
 
 ## License

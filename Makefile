@@ -3,7 +3,7 @@
 # make generate   src/parser.c from grammar.js (ABI 14: Emacs 29 and 30's
 #                 tree-sitter 0.20-0.24 load it)
 # make test       the corpus and highlight tests under test/
-# make corpus     parse every Soma file in ../soma and ../pantheon
+# make corpus     parse every Soma file in ../soma and ../market
 TS = npx tree-sitter
 EXT = $(if $(filter Darwin,$(shell uname)),dylib,so)
 LIB = libtree-sitter-soma.$(EXT)
